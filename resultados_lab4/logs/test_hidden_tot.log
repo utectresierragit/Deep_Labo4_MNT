@@ -1,0 +1,7 @@
+Split: test_hidden
+Estrategia: tot
+Tickets procesados: 10
+Tiempo wall (s): 373.518
+Total llamadas LLM: 20
+Total max_new_tokens: 10240
+Total tiempo por ticket (s): 373.516

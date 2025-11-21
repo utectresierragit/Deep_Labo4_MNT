@@ -1,0 +1,7 @@
+Split: test_hidden
+Estrategia: cot_sc
+Tickets procesados: 10
+Tiempo wall (s): 622.047
+Total llamadas LLM: 50
+Total max_new_tokens: 25600
+Total tiempo por ticket (s): 622.047

@@ -1,0 +1,2 @@
+﻿split,estrategia,num_tickets,total_llamadas_llm,total_max_new_tokens,total_tiempo_segundos,tiempo_medio_segundos,tiempo_wall_estrategia_seg
+test_public,few_shot,10,10,5120,86.35099005699158,8.635099005699157,86.3524386882782

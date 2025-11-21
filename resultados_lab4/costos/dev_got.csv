@@ -1,0 +1,2 @@
+﻿split,estrategia,num_tickets,total_llamadas_llm,total_max_new_tokens,total_tiempo_segundos,tiempo_medio_segundos,tiempo_wall_estrategia_seg
+dev,got,10,20,10240,427.4967346191406,42.749673461914064,427.4967346191406

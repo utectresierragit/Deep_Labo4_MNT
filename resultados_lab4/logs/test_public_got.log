@@ -1,0 +1,7 @@
+Split: test_public
+Estrategia: got
+Tickets procesados: 10
+Tiempo wall (s): 418.600
+Total llamadas LLM: 20
+Total max_new_tokens: 10240
+Total tiempo por ticket (s): 418.598

@@ -1,0 +1,7 @@
+Split: dev
+Estrategia: cot
+Tickets procesados: 10
+Tiempo wall (s): 101.457
+Total llamadas LLM: 10
+Total max_new_tokens: 5120
+Total tiempo por ticket (s): 101.457

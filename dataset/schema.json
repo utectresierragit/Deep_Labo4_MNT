@@ -1,0 +1,113 @@
+{
+  "type": "object",
+  "required": [
+    "intent",
+    "priority",
+    "route_team",
+    "notify",
+    "entities",
+    "action_plan"
+  ],
+  "properties": {
+    "intent": {
+      "type": "string",
+      "enum": [
+        "billing",
+        "login",
+        "outage",
+        "security",
+        "cancellation",
+        "feature_request",
+        "bug_report"
+      ]
+    },
+    "priority": {
+      "type": "string",
+      "enum": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ]
+    },
+    "route_team": {
+      "type": "string",
+      "enum": [
+        "billing_ops",
+        "auth_platform",
+        "infra_oncall",
+        "security_ir",
+        "cx_retention",
+        "product_mgmt",
+        "app_backend"
+      ]
+    },
+    "notify": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "entities": {
+      "type": "object",
+      "required": [
+        "customer_tier",
+        "impact",
+        "downtime_minutes",
+        "payment_risk",
+        "has_sensitive_data"
+      ],
+      "properties": {
+        "customer_tier": {
+          "type": "string",
+          "enum": [
+            "free",
+            "standard",
+            "enterprise"
+          ]
+        },
+        "impact": {
+          "type": "string",
+          "enum": [
+            "single_user",
+            "multi_users_same_team",
+            "org_wide"
+          ]
+        },
+        "downtime_minutes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "payment_risk": {
+          "type": "string",
+          "enum": [
+            "low",
+            "medium",
+            "high"
+          ]
+        },
+        "has_sensitive_data": {
+          "type": "boolean"
+        },
+        "critical_feature_blocked": {
+          "type": "boolean"
+        },
+        "lang": {
+          "type": "string",
+          "enum": [
+            "es",
+            "en"
+          ]
+        }
+      }
+    },
+    "action_plan": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 3,
+      "maxItems": 6
+    }
+  }
+}

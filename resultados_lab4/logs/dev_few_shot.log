@@ -1,0 +1,7 @@
+Split: dev
+Estrategia: few_shot
+Tickets procesados: 10
+Tiempo wall (s): 86.811
+Total llamadas LLM: 10
+Total max_new_tokens: 5120
+Total tiempo por ticket (s): 86.810
